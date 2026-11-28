@@ -112,8 +112,12 @@ async function handleContact(req, res) {
 }
 
 createServer(async (req, res) => {
-  let pathname;
-  try { pathname = decodeURIComponent(new URL(req.url, "http://x").pathname); }
+  let pathname, query;
+  try {
+    const u = new URL(req.url, "http://x");
+    pathname = decodeURIComponent(u.pathname);
+    query = u.searchParams;
+  }
   catch { return serveStatic(req, res, "/404"); }
   if (req.method === "GET" && pathname === "/healthz") return send(res, 200, JSON.stringify({ ok: true }), "application/json");
   if (req.method === "GET" && pathname === "/open") {
@@ -121,7 +125,7 @@ createServer(async (req, res) => {
     try { gif = readFileSync(join(PUB, "pixel.gif")); }
     catch { return send(res, 404, "no pixel", "text/plain"); }
     const ip = (req.headers["x-forwarded-for"] || "").split(",")[0].trim() || (req.socket && req.socket.remoteAddress) || "";
-    console.log("OPEN", (req.query && req.query.t) || "none", ip);
+    console.log("OPEN", query.get("t") || "none", ip);
     res.writeHead(200, {
       "Content-Type": "image/gif", "Content-Length": gif.length,
       "Cache-Control": "no-store, no-cache, no-cache=Set-Cookie, private, max-age=0",
