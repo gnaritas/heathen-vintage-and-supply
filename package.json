@@ -1,0 +1,9 @@
+{
+  "name": "heathen-vintage-and-supply-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Heathen Vintage & Supply — Bellingham WA — antiques, vintage denim, western & military wear, chainstitch studio (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
