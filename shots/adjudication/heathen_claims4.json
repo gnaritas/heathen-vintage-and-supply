@@ -1,0 +1,418 @@
+{
+"/@desktop": {
+"index": {
+"hero_meta": {
+"h1_left": 100,
+"hm_left": 100,
+"hm_text_left": 100
+},
+"features": [
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 1393.3,
+"h3_top": 1431.6,
+"link_top": null,
+"link_txt": null
+},
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 1393.3,
+"h3_top": 1431.6,
+"link_top": null,
+"link_txt": null
+},
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 1393.3,
+"h3_top": 1431.6,
+"link_top": null,
+"link_txt": null
+}
+],
+"glance_rows": [
+{
+"label": "Grand openin",
+"b_left": 783.9,
+"b_right": 892,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 758.9
+},
+{
+"label": "Denim",
+"b_left": 783.9,
+"b_right": 830.3,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 803.4
+},
+{
+"label": "Wear",
+"b_left": 783.9,
+"b_right": 820.8,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 848
+},
+{
+"label": "Studio",
+"b_left": 783.9,
+"b_right": 831.2,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 892.6
+},
+{
+"label": "Also",
+"b_left": 783.9,
+"b_right": 816.8,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 937.1
+},
+{
+"label": "Hours",
+"b_left": 783.9,
+"b_right": 827.8,
+"val_left": null,
+"li_left": 783.9,
+"li_top": 1005.3
+}
+],
+"dish_columns": [
+[
+{
+"t": 1807.6,
+"b": 1888.7,
+"l": 164
+},
+{
+"t": 1807.6,
+"b": 1888.7,
+"l": 677
+},
+{
+"t": 1896.7,
+"b": 1977.8,
+"l": 164
+},
+{
+"t": 1896.7,
+"b": 1977.8,
+"l": 677
+},
+{
+"t": 1985.8,
+"b": 2066.9,
+"l": 164
+},
+{
+"t": 1985.8,
+"b": 2066.9,
+"l": 677
+},
+{
+"t": 2074.9,
+"b": 2156,
+"l": 164
+},
+{
+"t": 2074.9,
+"b": 2156,
+"l": 677
+}
+]
+],
+"nav_rows": [
+{
+"txt": "Carry",
+"t": 27,
+"cy": 38.8,
+"l": 585.7
+},
+{
+"txt": "Denim",
+"t": 27,
+"cy": 38.8,
+"l": 647.4
+},
+{
+"txt": "Western & Milita",
+"t": 27,
+"cy": 38.8,
+"l": 715.9
+},
+{
+"txt": "Studio",
+"t": 27,
+"cy": 38.8,
+"l": 870.3
+},
+{
+"txt": "Visit",
+"t": 27,
+"cy": 38.8,
+"l": 939.5
+},
+{
+"txt": "Contact",
+"t": 27,
+"cy": 38.8,
+"l": 993.4
+},
+{
+"txt": "Call (360) 441-9",
+"t": 14,
+"cy": 38.8,
+"l": 1072
+}
+]
+}
+},
+"/visit@desktop": {
+"nap": [
+{
+"label": "Address",
+"b_left": 164,
+"b_bottom": 655.4,
+"val_first_left": 250,
+"val_first_bottom": 656.4
+},
+{
+"label": "Phone",
+"b_left": 164,
+"b_bottom": 723,
+"val_first_left": 250,
+"val_first_bottom": 724
+},
+{
+"label": "Email",
+"b_left": 164,
+"b_bottom": 766.3,
+"val_first_left": 250,
+"val_first_bottom": 767.3
+},
+{
+"label": "Instagram",
+"b_left": 164,
+"b_bottom": 809.6,
+"val_first_left": 251.9,
+"val_first_bottom": 810.6
+}
+]
+},
+"/@mobile": {
+"index": {
+"hero_meta": {
+"h1_left": 20,
+"hm_left": 20,
+"hm_text_left": 20
+},
+"features": [
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 2209.8,
+"h3_top": 2248.1,
+"link_top": null,
+"link_txt": null
+},
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 2462.2,
+"h3_top": 2500.5,
+"link_top": null,
+"link_txt": null
+},
+{
+"before_content": "none",
+"before_pos": "static",
+"before_top": "auto",
+"svg_top": 2714.6,
+"h3_top": 2753,
+"link_top": null,
+"link_txt": null
+}
+],
+"glance_rows": [
+{
+"label": "Grand openin",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1433.7
+},
+{
+"label": "Denim",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1504.8
+},
+{
+"label": "Wear",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1576
+},
+{
+"label": "Studio",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1647.1
+},
+{
+"label": "Also",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1718.2
+},
+{
+"label": "Hours",
+"b_left": 91,
+"b_right": 339,
+"val_left": null,
+"li_left": 91,
+"li_top": 1812.9
+}
+],
+"dish_columns": [
+[
+{
+"t": 3087.1,
+"b": 3168.2,
+"l": 64
+},
+{
+"t": 3176.2,
+"b": 3257.3,
+"l": 64
+},
+{
+"t": 3265.3,
+"b": 3346.4,
+"l": 64
+},
+{
+"t": 3354.4,
+"b": 3435.5,
+"l": 64
+},
+{
+"t": 3443.5,
+"b": 3524.6,
+"l": 64
+},
+{
+"t": 3532.6,
+"b": 3613.7,
+"l": 64
+},
+{
+"t": 3621.7,
+"b": 3702.8,
+"l": 64
+},
+{
+"t": 3710.8,
+"b": 3792,
+"l": 64
+}
+]
+],
+"nav_rows": [
+{
+"txt": "Carry",
+"t": 51.1,
+"cy": 62.9,
+"l": 18
+},
+{
+"txt": "Denim",
+"t": 51.1,
+"cy": 62.9,
+"l": 73.7
+},
+{
+"txt": "Western & Milita",
+"t": 51.1,
+"cy": 62.9,
+"l": 136.2
+},
+{
+"txt": "Studio",
+"t": 51.1,
+"cy": 62.9,
+"l": 284.5
+},
+{
+"txt": "Visit",
+"t": 103.7,
+"cy": 115.5,
+"l": 18
+},
+{
+"txt": "Contact",
+"t": 103.7,
+"cy": 115.5,
+"l": 65.8
+},
+{
+"txt": "Call (360) 441-9",
+"t": 90.7,
+"cy": 115.5,
+"l": 138.4
+}
+]
+}
+},
+"/visit@mobile": {
+"nap": [
+{
+"label": "Address",
+"b_left": 64,
+"b_bottom": 811.5,
+"val_first_left": 150,
+"val_first_bottom": 812.5
+},
+{
+"label": "Phone",
+"b_left": 64,
+"b_bottom": 879.1,
+"val_first_left": 150,
+"val_first_bottom": 880.1
+},
+{
+"label": "Email",
+"b_left": 64,
+"b_bottom": 922.4,
+"val_first_left": 150,
+"val_first_bottom": 923.4
+},
+{
+"label": "Instagram",
+"b_left": 64,
+"b_bottom": 965.7,
+"val_first_left": 151.9,
+"val_first_bottom": 966.7
+}
+]
+}
+}

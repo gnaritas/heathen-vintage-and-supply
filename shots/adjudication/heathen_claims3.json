@@ -1,0 +1,204 @@
+{
+"/@desktop": {
+"radii_ragged": [],
+"index": {
+"glance": {
+"pairs": [
+{
+"label": "Heathen at a g",
+"dt_right": 1129,
+"dd_left": 743.9,
+"gap": -385.1,
+"row_top": 724.3
+}
+],
+"dt_left": 743.9,
+"btn_left": 743.9,
+"card_left": 716.9,
+"card_pad_left": "26px",
+"cols": "none"
+},
+"why": [
+{
+"card_top": 1366.3,
+"card_left": 124,
+"h4_top": null,
+"h3_top": 1431.6,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+},
+{
+"card_top": 1366.3,
+"card_left": 475.3,
+"h4_top": null,
+"h3_top": 1431.6,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+},
+{
+"card_top": 1366.3,
+"card_left": 826.7,
+"h4_top": null,
+"h3_top": 1431.6,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+}
+],
+"racks": []
+}
+},
+"/visit@desktop": {
+"radii_ragged": [],
+"visit": {
+"mapcell_left": 716.9,
+"nap_b_left": 164,
+"mapnote_left": 716.9,
+"hours_th_left": null,
+"hours_td_left": 124.5,
+"hours_note_left": 124,
+"hours_edges": [
+[
+124.5,
+425.7,
+"Wednesday \u2013 Fr",
+"start"
+],
+[
+425.7,
+672.4,
+"Noon \u2013 6:00 p.",
+"right"
+]
+]
+}
+},
+"/chainstitch-studio@desktop": {
+"radii_ragged": [],
+"stitch": {
+"top": "1px rgb(211, 198, 166)",
+"left": "4px rgb(44, 63, 102)",
+"bottom": "1px rgb(211, 198, 166)",
+"right": "1px rgb(211, 198, 166)",
+"radius": "12px",
+"border_style": "solid"
+}
+},
+"/vintage-denim@desktop": {
+"radii_ragged": []
+},
+"/thanks@desktop": {
+"radii_ragged": [],
+"thanks": {
+"right": 718.7,
+"vw": 1280,
+"host_right": 761.8
+}
+},
+"/notfound@desktop": {
+"radii_ragged": []
+},
+"/@mobile": {
+"radii_ragged": [],
+"index": {
+"glance": {
+"pairs": [
+{
+"label": "Heathen at a g",
+"dt_right": 339,
+"dd_left": 51,
+"gap": -288,
+"row_top": 1399.1
+}
+],
+"dt_left": 51,
+"btn_left": 51,
+"card_left": 24,
+"card_pad_left": "26px",
+"cols": "none"
+},
+"why": [
+{
+"card_top": 2182.8,
+"card_left": 24,
+"h4_top": null,
+"h3_top": 2248.1,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+},
+{
+"card_top": 2435.2,
+"card_left": 24,
+"h4_top": null,
+"h3_top": 2500.5,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+},
+{
+"card_top": 2687.6,
+"card_left": 24,
+"h4_top": null,
+"h3_top": 2753,
+"a_top": null,
+"a_left": null,
+"a_txt": null
+}
+],
+"racks": []
+}
+},
+"/visit@mobile": {
+"radii_ragged": [],
+"visit": {
+"mapcell_left": 24,
+"nap_b_left": 64,
+"mapnote_left": 24,
+"hours_th_left": null,
+"hours_td_left": 24.5,
+"hours_note_left": 24,
+"hours_edges": [
+[
+24.5,
+188,
+"Wednesday \u2013 Fr",
+"start"
+],
+[
+188,
+365.5,
+"Noon \u2013 6:00 p.",
+"right"
+]
+]
+}
+},
+"/chainstitch-studio@mobile": {
+"radii_ragged": [],
+"stitch": {
+"top": "1px rgb(211, 198, 166)",
+"left": "4px rgb(44, 63, 102)",
+"bottom": "1px rgb(211, 198, 166)",
+"right": "1px rgb(211, 198, 166)",
+"radius": "12px",
+"border_style": "solid"
+}
+},
+"/vintage-denim@mobile": {
+"radii_ragged": []
+},
+"/thanks@mobile": {
+"radii_ragged": [],
+"thanks": {
+"right": 301.3,
+"vw": 390,
+"host_right": 366
+}
+},
+"/notfound@mobile": {
+"radii_ragged": []
+}
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "page": "index",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1.  Header: The logo glyph (chain-loop icon) is slightly misaligned vertically with the \"Heathen Vintage & Supply\" text.\n2.  Header: The navigation links (\"Carry\", \"Denim\", \"Western & Military\", \"Studio\", \"Visit\", \"Contact\") are not evenly spaced. \"Carry\" and \"Denim\" have less space between them than the others.\n3.  Hero Section: The \"Open Wed-Fri noon-6 \u00b7 Sat 10-8 \u00b7 1998 Midway Lane, Unit 130, Bellingham\" text is slightly misaligned to the left compared to the main heading and description above it.\n4.  The Shop Section: The \"Heathen at a glance\" card has uneven spacing between the key-value pairs (e.g., \"Grand opening\" and \"Denim\" have more space than \"Denim\" and \"Wear\").\n5.  The Shop Section: The \"Hours & directions\" button inside the \"Heathen at a glance\" card is not centered horizontally within the card.\n6.  Three Corners of the Shop Section: The \"01\", \"02\", and \"03\" numbers in the cards are not vertically aligned with the top of their respective card titles (\"Vintage & used denim\", \"Western & military\", \"The chainstitch studio\").\n7.  Three Corners of the Shop Section: The \"Dig for denim \u2192\" link in the first card is not vertically aligned with the \"Workwear racks \u2192\" and \"Try the machine \u2192\" links in the other two cards.\n8.  On the Racks Right Now Section: The horizontal divider lines between the list items (e.g., below \"Vintage & used denim\") are not consistently aligned across the two columns. The lines in the right column are slightly higher than those in the left column.\n9.  On the Racks Right Now Section: The \"Full carry list\" and \"Ask about something specific\" buttons are not vertically aligned with each other. \"Ask about something specific\" is slightly lower.\n10. Find Us Section: The \"Noon \u2013 6:00 p.m.\" and \"10:00 a.m. \u2013 8:00 p.m.\" times in the hours table are not right-aligned with the \"Call (360) 441-9638\" text below them.\n11. Find Us Section: The \"Message us\" and \"Directions & FAQ\" buttons are not vertically aligned with each other. \"Directions & FAQ\" is slightly lower.\n12. Find Us Section: The Google Maps placeholder box is blank.\n13. Footer: The text \"Heathen Vintage & Supply \u2014 antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is slightly misaligned to the left compared to the \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" text below it.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "what-we-carry",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is slightly misaligned vertically with the logo glyph.\n2. Footer: The text \"jason@heathenvintage.com\" is not underlined, while the other links in the same line are.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "vintage-denim",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The text \"antiques, vintage denim, western and milit\" is cut off, indicating text overflow or clipping.\n2. Footer: The text \"ary wear, and a chainstitch studio in north\" is cut off, indicating text overflow or clipping.\n3. Footer: The text \"Bellingham, Washington.\" is cut off, indicating text overflow or clipping.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "western-military",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1.  **Content Section:** The text \"Western accessories\" and \"the hardware that goes with it\" are slightly clipped on the right side.\n2.  **Content Section:** The text \"Textiles\" and \"the fabric layer under everything here\" are slightly clipped on the right side.\n3.  **Footer:** The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north\" is clipped on the right side.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "chainstitch-studio",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is cut off at the end of the line.\n2. Footer: The text \"Open Wednesday\u2014Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" is not aligned with the text above it.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "visit",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The dashed gold 'stitch' divider line below the header is missing its end-dash on the right side.\n2. Main content area: The text \"Hours as published by Cascadia Daily News, November 24, 2026.\" is not aligned with the left edge of the \"Wednesday - Friday\" text above it.\n3. Main content area: The text \"What's newly in stock: Instagram @heathenvintage.\" is not aligned with the left edge of the \"ADDRESS\" text above it.\n4. Footer: The dashed gold 'stitch' divider line above the footer is missing its end-dash on the right side.\n5. Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is not aligned with the left edge of the \"Heathen Vintage & Supply\" text.\n6. Footer: The text \"Open Wednesday\u2013Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" is not aligned with the left edge of the address line above it.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "contact",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1.  Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is cut off at the end, not fully visible.\n2.  Footer: The text \"Open Wednesday\u2013Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" is cut off at the end, not fully visible.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "privacy",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The text \"antiques, vintage denim, western and milit\" is cut off, indicating text overflow or clipping.\n2. Footer: The text \"ary wear, and a chainstitch studio in north\" is cut off, indicating text overflow or clipping.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "notfound",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The phone number (360) 441-9638 is underlined, but the email address and social media links are not, creating an inconsistent visual style for clickable elements.\n2. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is not aligned with the text above it; it is shifted slightly to the left.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "thanks",
+  "vp": "desktop",
+  "verdict": "DEFECTS",
+  "notes": "1. Main content: The email address \"jason@heathenvintage.com\" is partially clipped on the right side.\n2. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is not aligned with the content above it; it is shifted to the left.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "index",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The phone number \"Call (360) 441-9638\" is not aligned with the other navigation links.\n2. \"Heathen at a glance\" card: The dashed divider lines are not consistently aligned with the text above and below them. For example, the line below \"Grand opening\" is too close to \"Denim\", and the line below \"Denim\" is too close to \"Wear\".\n3. \"Three corners of the shop\" cards: The number \"01\" in the first card is slightly misaligned vertically with the logo glyph. This is also true for \"02\" and \"03\" in their respective cards.\n4. \"What a first visit turns up\" section: The dashed divider lines are not consistently aligned with the text above and below them. For example, the line below \"Vintage & used denim\" is too close to \"Western clothing & accessories\".\n5. \"Find Us\" section: The table for store hours has inconsistent spacing between the left column (days) and the right column (times). For example, \"Wednesday \u2013 Friday\" has more space before \"Noon \u2013 6:00 p.m.\" than \"Saturday\" has before \"10:00 a.m. \u2013 8:00 p.m.\".\n6. Footer: The email address \"jason@heathenvintage.com\" and the Instagram handle \"@heathenvintage\" are not aligned with the phone number above them.\n7. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is not aligned with the content above it.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "what-we-carry",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Call (360) 441-9638\" text is not vertically aligned with \"Visit\" and \"Contact\".\n2. Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is not vertically aligned with the logo and shop name.\n3. Footer: The text \"Open Wednesday\u2013Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" is not vertically aligned with the preceding contact information.\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "vintage-denim",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Vintage & Supply\" text is slightly cut off on the right side.\n2. Main content: The \"Vintage & used denim\" heading is slightly cut off on the right side.\n3. Main content: The \"Hunting a specific cut?\" card has a slightly uneven top-left border radius compared to the other corners.\n4. Footer: The \"Heathen Vintage & Supply\" text is slightly cut off on the right side.\n5. Footer: The \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" text is slightly cut off on the right side.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "western-military",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Vintage & Supply\" text is slightly misaligned vertically with \"Heathen\".\n2. Header: The \"Call (360) 441-9638\" button text is not vertically centered within the button.\n3. Main Content: The text \"The workwear half of the racks\" has a slightly uneven line height or vertical spacing between the lines.\n4. Main Content: The text \"shirts and wear off the rack\" is slightly misaligned to the left compared to the other descriptive texts below the bold headings.\n5. Main Content: The text \"the fabric layer under everything here\" is slightly misaligned to the left compared to the other descriptive texts below the bold headings.\n6. Main Content: The \"Why these two share a rack\" card has a slightly uneven top padding compared to the left/right padding of the text inside.\n7. Footer: The \"Instagram\" and \"Facebook\" links are not aligned with the preceding text \"jason@heathenvintage.com\" and \"@heathenvintage\" respectively, creating a jagged left edge.\n8. Footer: The text \"Open Wednesday\u2013Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" has inconsistent spacing around the \"\u00b7\" separators.\n9. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" has inconsistent spacing around the \"\u00b7\" separator.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "chainstitch-studio",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Visit\" and \"Contact\" links are too close to the \"Call (360) 441-9638\" text, causing them to appear as a single, glued block.\n2. Main content: The \"The stitch itself\" card has a blue border that is not consistently applied; the top-left corner has a thicker, darker blue line that doesn't match the rest of the border.\n3. Footer: The text \"antiques, vintage denim, western and military wear, and a chainstitch studio in north Bellingham, Washington.\" is not aligned with the \"Heathen Vintage & Supply\" text above it, creating an uneven left margin.\n4. Footer: The line \"Open Wednesday\u2013Friday noon to 6 \u00b7 Saturday 10 to 8 \u00b7 closed the rest of the week\" is too close to the horizontal rule above it, creating a glued block.\n5. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is not aligned with the content above it, creating an uneven left margin.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "visit",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Visit\" and \"Contact\" links are not aligned with the \"Call (360) 441-9638\" text.\n2. Hours section: The \"Sunday \u2013 Monday & Tuesday\" text is not vertically aligned with the \"Call (360) 441-9638\" text.\n3. Contact Information: The \"PHONE\" label is not aligned with the \"(360) 441-9638\" text.\n4. Contact Information: The \"EMAIL\" label is not aligned with the \"jason@heathenvintage.com\" text.\n5. Contact Information: The \"INSTAGRAM\" label is not aligned with the \"@heathenvintage \u00b7 Facebook\" text.\n6. Footer: The \"IRONGATE \u00b7 NORTH BELLINGHAM,\" text is cut off, with \"WASHINGTON\" appearing on a new line.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "contact",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Heathen Vintage & Supply\" logo text is slightly misaligned with the chain-loop glyph, appearing to be a few pixels lower.\n2. Contact Form: The text \"We only use what you send to answer you.\" is slightly misaligned to the left compared to the \"Send message\" button above it.\n3. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is misaligned to the left compared to the content above it in the footer.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "privacy",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Call (360) 441-9638\" text is bold, but the other navigation links (\"Visit\", \"Contact\") are not, creating an inconsistent visual hierarchy.\n2. Footer: The \"Facebook\" link is partially clipped on the right side.\n3. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is not aligned with the other text in the footer; it appears to be shifted slightly to the left.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "notfound",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Header: The \"Heathen Vintage & Supply\" text is slightly cut off on the right side.\n2. Navigation: The \"Western & Military\" navigation item is partially cut off on the right.\n3. Navigation: The \"Studio\" navigation item is partially cut off on the right.\n4. 404 Section: The \"What we carry\" button is partially cut off on the right.\n5. Footer: The \"Instagram\" link is partially cut off on the right.\n6. Footer: The \"Facebook\" link is partially cut off on the right.\n7. Footer: The \"Saturday 10 to 8\" text is partially cut off on the right.\n8. Footer: The \"NORTH BELLINGHAM,\" text is partially cut off on the right.\n9. Footer: The \"WASHINGTON\" text is partially cut off on the right.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "page": "thanks",
+  "vp": "mobile",
+  "verdict": "DEFECTS",
+  "notes": "1. Footer: The text \"IRONGATE \u00b7 NORTH BELLINGHAM, WASHINGTON\" is split onto two lines, with \"WASHINGTON\" on its own line, which looks like an unintended line break.\n\nVERDICT: DEFECTS"
+ }
+]

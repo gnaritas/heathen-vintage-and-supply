@@ -1,0 +1,506 @@
+{
+"/@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+},
+"nav_gaps": [
+{
+"pair": "Carry -> Denim",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Denim -> Western & Mili",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Western & Mili -> Studio",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Studio -> Visit",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Visit -> Contact",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Contact -> Call (360) 441",
+"gap": 22,
+"cy_delta": 0,
+"row": "same"
+}
+],
+"hero": null
+},
+"/what-we-carry@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/vintage-denim@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/western-military@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/chainstitch-studio@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/visit@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+},
+"nap": []
+},
+"/contact@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+},
+"nap": [],
+"form": null
+},
+"/privacy@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/notfound@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/thanks@desktop": {
+"overflow": {
+"vw": 1280,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 38.8,
+"text_cy": 38.2,
+"delta": 0.6,
+"svg_top": 29.3,
+"text_top": 25.2
+},
+"foot_text": null,
+"text_right": {
+"vw": 1280,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+},
+"nav_gaps": [
+{
+"pair": "Carry -> Denim",
+"gap": 16,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Denim -> Western & Mili",
+"gap": 16,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Western & Mili -> Studio",
+"gap": 16,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Studio -> Visit",
+"gap": -313.8,
+"cy_delta": 52.6,
+"row": "wrapped"
+},
+{
+"pair": "Visit -> Contact",
+"gap": 16,
+"cy_delta": 0,
+"row": "same"
+},
+{
+"pair": "Contact -> Call (360) 441",
+"gap": 16,
+"cy_delta": 0,
+"row": "same"
+}
+],
+"hero": null
+},
+"/what-we-carry@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/vintage-denim@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/western-military@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/chainstitch-studio@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/visit@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+},
+"nap": []
+},
+"/contact@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+},
+"nap": [],
+"form": null
+},
+"/privacy@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/notfound@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+},
+"/thanks@mobile": {
+"overflow": {
+"vw": 390,
+"offenders": [],
+"clipped": [],
+"worst": 0
+},
+"brand": {
+"svg_cy": 22.6,
+"text_cy": 22,
+"delta": 0.6,
+"svg_top": 13.1,
+"text_top": 9
+},
+"foot_text": null,
+"text_right": {
+"vw": 390,
+"maxTextRight": 0,
+"near_right": []
+}
+}
+}

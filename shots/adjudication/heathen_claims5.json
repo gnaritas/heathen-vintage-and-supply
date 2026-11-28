@@ -1,0 +1,156 @@
+{
+"/@desktop": {
+"cards": [
+"ref: <Node>",
+"ref: <Node>",
+"ref: <Node>"
+],
+"has01": true
+},
+"/contact@desktop": {
+"rows": [
+{
+"tag": "label",
+"cls": "",
+"l": 153,
+"rgt": 643.9,
+"t": 457.4,
+"w": 490.9
+},
+{
+"tag": "label",
+"cls": "",
+"l": 153,
+"rgt": 643.9,
+"t": 554,
+"w": 490.9
+},
+{
+"tag": "label",
+"cls": "",
+"l": 153,
+"rgt": 643.9,
+"t": 650.6,
+"w": 490.9
+},
+{
+"tag": "label",
+"cls": "",
+"l": 153,
+"rgt": 643.9,
+"t": 747.2,
+"w": 490.9
+},
+{
+"tag": "p",
+"cls": "cta-row",
+"l": 153,
+"rgt": 643.9,
+"t": 949,
+"w": 490.9
+},
+{
+"tag": "p",
+"cls": "fineprint",
+"l": 153,
+"rgt": 643.9,
+"t": 1006,
+"w": 490.9
+}
+],
+"after": [
+{
+"txt": "Send message",
+"l": 153,
+"t": 949
+},
+{
+"txt": "We only use what you send to answer you.",
+"l": 153,
+"t": 1006
+},
+{
+"txt": "1998 Midway Lane, Unit 130, Bellingham, WA 9",
+"l": 716.9,
+"t": 953
+}
+]
+},
+"/@mobile": {
+"cards": [
+"ref: <Node>",
+"ref: <Node>",
+"ref: <Node>"
+],
+"has01": true
+},
+"/contact@mobile": {
+"rows": [
+{
+"tag": "label",
+"cls": "",
+"l": 53,
+"rgt": 337,
+"t": 546.5,
+"w": 284
+},
+{
+"tag": "label",
+"cls": "",
+"l": 53,
+"rgt": 337,
+"t": 643.1,
+"w": 284
+},
+{
+"tag": "label",
+"cls": "",
+"l": 53,
+"rgt": 337,
+"t": 739.8,
+"w": 284
+},
+{
+"tag": "label",
+"cls": "",
+"l": 53,
+"rgt": 337,
+"t": 836.4,
+"w": 284
+},
+{
+"tag": "p",
+"cls": "cta-row",
+"l": 53,
+"rgt": 337,
+"t": 1038.2,
+"w": 284
+},
+{
+"tag": "p",
+"cls": "fineprint",
+"l": 53,
+"rgt": 337,
+"t": 1095.2,
+"w": 284
+}
+],
+"after": [
+{
+"txt": "Send message",
+"l": 53,
+"t": 1038.2
+},
+{
+"txt": "We only use what you send to answer you.",
+"l": 53,
+"t": 1095.2
+},
+{
+"txt": "1998 Midway Lane, Unit 130, Bellingham, WA 9",
+"l": 24,
+"t": 1703.8
+}
+]
+}
+}
